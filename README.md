@@ -1,3 +1,6 @@
+Here is a README.md template tailored for your Chatbot Platform project using FastAPI backend and React frontend:
+
+```markdown
 # Chatbot Platform with User Authentication and Project Management
 
 ## Overview
@@ -36,3 +39,50 @@ This project is a minimal chatbot platform with:
 
 Clone the repo:
 
+```
+git clone https://github.com/username/repo.git
+cd repo
+```
+
+### Backend Setup
+
+```
+cd backend
+python -m venv .venv
+source .venv/bin/activate  # On Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+uvicorn main:app --reload
+```
+
+### Frontend Setup
+
+```
+cd ../frontend-new
+npm install
+npm start
+```
+
+Open browser at `http://localhost:3000`
+
+### Deployment
+
+- Build frontend: `npm run build`
+- Serve build from backend using FastAPI static files
+- Deploy using services like Heroku, Vercel, or AWS
+
+## Project Structure
+
+```
+backend/          # FastAPI backend source code
+frontend/     # React frontend source code
+```
+
+## Usage
+
+- Register a new user
+- Create projects and agents through dashboard
+- Interact with future chatbot interface (to be implemented)
+
+## License
+
+MIT License
