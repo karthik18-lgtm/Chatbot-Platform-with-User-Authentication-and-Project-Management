@@ -1,6 +1,4 @@
-Here is a README.md template tailored for your Chatbot Platform project using FastAPI backend and React frontend:
 
-```markdown
 # Chatbot Platform with User Authentication and Project Management
 
 ## Overview
